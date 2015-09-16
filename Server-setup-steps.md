@@ -1,10 +1,16 @@
-#### Open EC2 instance port: 
+#### Open EC2 instance port and SSH access: 
 
 1. Go to the Security Group settings in the left hand navigation (AWS EC2 Console)
 2. Find the Security Group that your instance is apart of (from instance details)
 3. Click on Inbound Rules
 4. Use the drop down and add a new "Custom TCP Rule"
-5. Click save and enjoy
+5. Use the drop down and add a new "SSH" rule with your IP
+6. Click save and enjoy
+
+#### Install necessary software: 
+1. Install git: 
+> sudo apt-get install git 
+2. 
 
 #### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
