@@ -8,8 +8,10 @@
 6. Click save and enjoy
 
 #### Install necessary software: 
+0. Run `sudo apt-get update`
 1. Install git: `sudo apt-get install git`
-2. 
+2. Install nodejs: `sudo apt-get install nodejs`
+3. Install npm: `sudo apt-get install npm`
 
 #### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
