@@ -9,7 +9,7 @@
 
 #### Install necessary software: 
 0. Run `sudo apt-get update`
-1. Install git: `sudo apt-get install git`
+1. Install git: `sudo apt-get install -y git-core`
 2. Install nodejs: `sudo apt-get install nodejs`
 3. Install npm: `sudo apt-get install npm`
 4. Install express: `sudo apt-get install -g express` 
