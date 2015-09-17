@@ -12,7 +12,7 @@
 Run `sudo apt-get update`
 Install git: `sudo apt-get install -y git-core`
 #### Install nodejs
-`sudo apt-get update`
+1. `sudo apt-get update`
 `sudo apt-get install python-software-properties python g++ make`
 `sudo add-apt-repository ppa:chris-lea/node.js`
 `sudo apt-get update`
