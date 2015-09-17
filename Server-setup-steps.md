@@ -36,9 +36,11 @@
 * sudo apt-get update
 * sudo apt-get install -y mongodb-org
 
-##### 8. Use the mongo server on the main server
+##### 8. Use the remote mongo server (on the main server)
 * Open app.js
-* change `var db = monk('localhost:27017/testDB');` to `var db = monk('ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB');`
+* Change:
+* `var db = monk('localhost:27017/testDB');` to 
+* `var db = monk('ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB');`
 
 ### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
