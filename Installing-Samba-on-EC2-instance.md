@@ -1,9 +1,11 @@
 ##### Installing Samba Server
 To install Samba and all necessary files, run the following from the command line
+
 `sudo apt-get install samba`
 
 ##### Configure a Samba User
 Now that samba is installed we have to configure a Samba user. It is important to note that the username you use must already exist on the machine. You can determine your current user by running $ echo $USER in the command line.
+
 `sudo smbpasswd -a [your username]`
 
 ##### Specifying File Shares
@@ -11,6 +13,7 @@ Samba is installed and we have a configured user. Now you have to configure some
 
 In /etc/samba/smb.conf, add the following to the end of the file:
 /path/to/directory = /home/ubuntu
+
 `[name of share]
         comment = File Shares
         path = /path/to/directory
@@ -23,11 +26,13 @@ In /etc/samba/smb.conf, add the following to the end of the file:
         delete veto files = yes`
 
 ##### Optional: Optimizing Samba
-To speed up the start of transfers, add the following lines in In /etc/samba/smb.conf, under the [global] section
+To speed up the start of transfers, add the following lines in In /etc/samba/smb.conf, under the [global] section  
+
 `socket options = TCP_NODELAY IPTOS_LOWDELAY SO_RCVBUF=65536 SO_SNDBUF=65536`
 
 ##### Restarting Samba
 In order for all changes to take effect you have to restart Samba
+
 `sudo /etc/init.d/smbd restart`
 
 ##### Open Up The Necessary Ports
