@@ -49,3 +49,5 @@ These ports are blocked by default
 5. Samba will now ask what share you want to mount. 
 
 That's it!
+
+More Details [here](http://mpriscella.com/installing-samba-on-your-ec2-instance/)
