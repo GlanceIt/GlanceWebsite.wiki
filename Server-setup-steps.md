@@ -38,10 +38,10 @@
 ##### 8. Use the remote mongo server (on the main server)
 * In /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
 * Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
-* Try connecting to it by running `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB` in cmd
+* Try connecting to it by running `mongo <remote-server>:27017/testDB` in cmd
 * Try to see the data by running `db.spotcollection.find().pretty()` in mongo CLI
 * Open app.js
-* Change `var db = monk('localhost:27017/testDB');` to `var db = monk('ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB');`
+* Change `var db = monk('localhost:27017/testDB');` to `var db = monk('<remote-server>:27017/testDB');`
 
 ### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
