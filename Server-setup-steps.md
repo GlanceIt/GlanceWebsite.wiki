@@ -7,14 +7,25 @@
 5. Use the drop down and add a new "SSH" rule with your IP
 6. Click save and enjoy
 
-#### Install necessary software: 
-0. Run `sudo apt-get update`
-1. Install git: `sudo apt-get install -y git-core`
-2. Install nodejs: `sudo apt-get install nodejs`
-3. Install npm: `sudo apt-get install npm`
-4. Install express: `sudo apt-get install -g express` 
-5. Checkout the code `git clone https://github.com/ltmk/GlanceApp.git`
-6. Cd to the GlanceApp directory and run `npm install`
+### Install necessary software: 
+#### 1. Install git
+1. Run `sudo apt-get update`
+2. Install git: `sudo apt-get install -y git-core`
+#### 2. Install nodejs
+`sudo apt-get update`
+`sudo apt-get install python-software-properties python g++ make`
+`sudo add-apt-repository ppa:chris-lea/node.js`
+`sudo apt-get update`
+`sudo apt-get install nodejs`
+#### 3. Install npm 
+`sudo apt-get install npm`
+#### 4. Install express 
+`sudo apt-get install -g express` 
+#### 5. Checkout the code
+`git clone https://github.com/ltmk/GlanceApp.git`
+#### 6. Install necessary node packages
+1. Cd to the GlanceApp directory
+2. Run `npm install`
 
 #### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
