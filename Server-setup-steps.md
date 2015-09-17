@@ -8,22 +8,22 @@
 6. Click save and enjoy
 
 ### Install necessary software: 
-#### 1. Install git
+#### Install git
 1. Run `sudo apt-get update`
 2. Install git: `sudo apt-get install -y git-core`
-#### 2. Install nodejs
+#### Install nodejs
 `sudo apt-get update`
 `sudo apt-get install python-software-properties python g++ make`
 `sudo add-apt-repository ppa:chris-lea/node.js`
 `sudo apt-get update`
 `sudo apt-get install nodejs`
-#### 3. Install npm 
+#### Install npm 
 `sudo apt-get install npm`
-#### 4. Install express 
+#### Install express 
 `sudo apt-get install -g express` 
-#### 5. Checkout the code
+#### Checkout the code
 `git clone https://github.com/ltmk/GlanceApp.git`
-#### 6. Install necessary node packages
+#### Install necessary node packages
 1. Cd to the GlanceApp directory
 2. Run `npm install`
 
