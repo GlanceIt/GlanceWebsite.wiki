@@ -8,9 +8,9 @@
 6. Click save and enjoy
 
 ### Install necessary software: 
-#### Install git
-* Run `sudo apt-get update`
-* Run `sudo apt-get install -y git-core`
+#### 1.Install git
+* `sudo apt-get update`
+* `sudo apt-get install -y git-core`
 
 #### Install nodejs
 * `sudo apt-get update`
