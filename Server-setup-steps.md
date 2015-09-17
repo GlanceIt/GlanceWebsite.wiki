@@ -36,7 +36,7 @@
 * Run `npm install`
 
 ##### 8. Use the remote mongo server (on the main server)
-* Make sure mongo DB port (27017) on the remote server is accessible from this server (Security group settings)
+* Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
 * Try connecting to it by running `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB` in cmd
 * Try to see the data by running `db.spotcollection.find().pretty()` in mongo CLI
 * Open app.js
