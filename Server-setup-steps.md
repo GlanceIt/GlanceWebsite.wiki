@@ -1,7 +1,7 @@
 ### Open EC2 instance port and SSH access: 
 
 1. Go to the Security Group settings in the left hand navigation (AWS EC2 Console)
-2. Find the Security Group that your instance is apart of (from instance details)
+2. Find the Security Group that your instance is using (from instance details)
 3. Click on Inbound Rules
 4. Use the drop down and add a new "Custom TCP Rule"
 5. Use the drop down and add a new "SSH" rule with your IP
