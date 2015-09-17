@@ -8,7 +8,7 @@
 6. Click save and enjoy
 
 ### Install necessary software: 
-#### 1. Install git
+##### 1. Install git
 * `sudo apt-get update`
 * `sudo apt-get install -y git-core`
 
