@@ -30,6 +30,12 @@
 * cd to the GlanceApp directory
 * Run `npm install`
 
+#### 7. Install MongoDB
+* sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+* echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
+* sudo apt-get update
+* sudo apt-get install -y mongodb-org
+
 ### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
 2. Add one of the following under "script":
