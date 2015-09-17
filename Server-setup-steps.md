@@ -12,25 +12,25 @@
 * `sudo apt-get update`
 * `sudo apt-get install -y git-core`
 
-#### 2. Install nodejs
+##### 2. Install nodejs
 * `sudo apt-get update`
 * `sudo apt-get install python-software-properties python g++ make`
 * `sudo add-apt-repository ppa:chris-lea/node.js`
 * `sudo apt-get update`
 * `sudo apt-get install nodejs`
 
-#### 3. Install npm 
+##### 3. Install npm 
 `sudo apt-get install npm`
-#### 4. Install express 
+##### 4. Install express 
 `sudo apt-get install -g express` 
-#### 5. Checkout the code
+##### 5. Checkout the code
 `git clone https://github.com/ltmk/GlanceApp.git`
 
-#### 6. Install necessary node packages
+##### 6. Install necessary node packages
 * cd to the GlanceApp directory
 * Run `npm install`
 
-#### 7. Install MongoDB
+##### 7. Install MongoDB
 * sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 * echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 * sudo apt-get update
