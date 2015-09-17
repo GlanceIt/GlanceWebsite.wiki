@@ -1,4 +1,4 @@
-#### Open EC2 instance port and SSH access: 
+### Open EC2 instance port and SSH access: 
 
 1. Go to the Security Group settings in the left hand navigation (AWS EC2 Console)
 2. Find the Security Group that your instance is apart of (from instance details)
@@ -30,7 +30,7 @@
 * Cd to the GlanceApp directory
 * Run `npm install`
 
-#### Auto start nodejs app on startup
+### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
 2. Add one of the following under "script":
  1. exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
@@ -39,7 +39,7 @@
 4. After restart this should get started automatically
 
 
-#### Auto start MongoDB daemon on startup
+### Auto start MongoDB daemon on startup
 1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
 2. To make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
  1. "sudo chown -R mongodb %dbpath%"
