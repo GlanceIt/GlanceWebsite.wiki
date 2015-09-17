@@ -30,6 +30,7 @@
 * `echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list`
 * `sudo apt-get update`
 * `sudo apt-get install -y mongodb-org`
+* Follow [this link](http://cwbuecheler.com/web/tutorials/2013/node-express-mongo) to create a DB and add data
 
 ##### 7. Install necessary node packages
 * cd to the GlanceApp directory
