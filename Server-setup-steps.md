@@ -9,8 +9,8 @@
 
 ### Install necessary software: 
 #### Install git
-1. Run `sudo apt-get update`
-2. Install git: `sudo apt-get install -y git-core`
+Run `sudo apt-get update`
+Install git: `sudo apt-get install -y git-core`
 #### Install nodejs
 `sudo apt-get update`
 `sudo apt-get install python-software-properties python g++ make`
@@ -24,8 +24,8 @@
 #### Checkout the code
 `git clone https://github.com/ltmk/GlanceApp.git`
 #### Install necessary node packages
-1. Cd to the GlanceApp directory
-2. Run `npm install`
+Cd to the GlanceApp directory
+Run `npm install`
 
 #### Auto start nodejs app on startup
 1. Create a /etc/init/node.conf file like [this example] (https://github.com/ltmk/GlanceApp/wiki/Example-node.conf) (from [this link] (http://excellencemagentoblog.com/blog/2014/06/10/amazon-ec2-nodejs/)).
