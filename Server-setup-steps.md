@@ -37,6 +37,9 @@
 * sudo apt-get install -y mongodb-org
 
 ##### 8. Use the remote mongo server (on the main server)
+* Make sure mongo DB port on the remote server is accessible from this server
+* Try connecting to it by running `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB` in cmd
+* Try to see the data by running `db.spotcollection.find().pretty()` in mongo CLI
 * Open app.js
 * Change `var db = monk('localhost:27017/testDB');` to `var db = monk('ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB');`
 
