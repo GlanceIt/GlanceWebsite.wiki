@@ -39,8 +39,8 @@
 ##### 8. Use the remote mongo server (on the main server)
 * On your remote server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
 * Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
-* Try connecting to it by running `mongo <remote-server>:27017/testDB` in cmd
-* Try to see the data by running `db.spotcollection.find().pretty()` in mongo CLI
+* Try connecting to remote mongod by running `mongo <remote-server>:27017/testDB` in cmd
+* Query for the DB data by running `db.spotcollection.find().pretty()` in mongo CLI
 * Open app.js
 * Change `var db = monk('localhost:27017/testDB');` to `var db = monk('<remote-server>:27017/testDB');`
 
