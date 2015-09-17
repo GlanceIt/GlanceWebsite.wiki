@@ -27,7 +27,7 @@
 `git clone https://github.com/ltmk/GlanceApp.git`
 
 #### 6. Install necessary node packages
-* Cd to the GlanceApp directory
+* cd to the GlanceApp directory
 * Run `npm install`
 
 ### Auto start nodejs app on startup
