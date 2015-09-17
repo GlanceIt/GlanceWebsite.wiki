@@ -13,16 +13,15 @@
 * `sudo apt-get install -y git-core`
 
 ##### 2. Install nodejs
-* `sudo apt-get update`
-* `sudo apt-get install python-software-properties python g++ make`
-* `sudo add-apt-repository ppa:chris-lea/node.js`
-* `sudo apt-get update`
-* `sudo apt-get install nodejs`
+* `curl --silent --location https://deb.nodesource.com/setup_0.12 | sudo bash -`
+* `sudo apt-get install --yes nodejs`
 
 ##### 3. Install npm 
 `sudo apt-get install npm`
+
 ##### 4. Install express 
 `sudo apt-get install -g express` 
+
 ##### 5. Checkout the code
 `git clone https://github.com/ltmk/GlanceApp.git`
 
