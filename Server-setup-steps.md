@@ -25,18 +25,18 @@
 ##### 5. Checkout the code
 `git clone https://github.com/ltmk/GlanceApp.git`
 
-##### 6. Install necessary node packages
+##### 6. Install MongoDB
+* `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10`
+* `echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list`
+* `sudo apt-get update`
+* `sudo apt-get install -y mongodb-org`
+
+##### 7. Install necessary node packages
 * cd to the GlanceApp directory
 * Run `npm install`
 
-##### 7. Install MongoDB
-* sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
-* echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
-* sudo apt-get update
-* sudo apt-get install -y mongodb-org
-
 ##### 8. Use the remote mongo server (on the main server)
-* Make sure mongo DB port on the remote server is accessible from this server
+* Make sure mongo DB port (27017) on the remote server is accessible from this server (Security group settings)
 * Try connecting to it by running `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB` in cmd
 * Try to see the data by running `db.spotcollection.find().pretty()` in mongo CLI
 * Open app.js
