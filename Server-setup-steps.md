@@ -33,7 +33,7 @@
 * Follow [this tutorial](http://cwbuecheler.com/web/tutorials/2013/node-express-mongo) to create a DB and add data
 
 ##### 7. Install necessary node packages
-* cd to the GlanceApp directory
+* cd to the code directory (GlanceApp)
 * Run `npm install`
 
 ##### 8. Use the remote mongo server (on the main server)
