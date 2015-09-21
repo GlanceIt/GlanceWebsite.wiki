@@ -24,6 +24,5 @@ in the mongo CLI, run:
 `db.spotcollection.aggregate([{$geoNear: { near: {type: "Point", coordinates: [-117.751724, 33.650691]}, distanceField: "dist.calculated", num: 5, spherical: true} } ])`
 
 in mongo CLI, run:
-
 `db.runCommand({geoNear: "spotcollection",  near: {type: "Point", coordinates: [ -117.751724, 33.650691 ]}, spherical: true} )`
 
