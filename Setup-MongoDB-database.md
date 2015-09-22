@@ -1,4 +1,4 @@
-#### Connect to remote mongo DB server 
+#### Connect to remote mongo DB CLI 
 on the command line run:
 
 `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB`
