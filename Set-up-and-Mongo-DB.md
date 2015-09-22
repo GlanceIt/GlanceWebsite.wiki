@@ -1,5 +1,7 @@
 #### Connect to remote mongo DB server 
-on the command line run `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB`
+on the command line run:
+
+`mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB`
 
 #### Insert data 
 Example: 
@@ -11,7 +13,7 @@ in mongo CLI, run:
 
 `db.spotcollection.createIndex({"Location": "2dsphere"})`
 
-the output will look like: 
+the output should look like: 
 `{
 	"createdCollectionAutomatically" : false,
 	"numIndexesBefore" : 1,
@@ -19,8 +21,32 @@ the output will look like:
 	"ok" : 1
 }`
 
+To verify that the index is created, run: 
 
-db.spotcollection.getIndexes()
+`db.spotcollection.getIndexes()`
+
+the output should look like: 
+
+`[
+	{
+		"v" : 1,
+		"key" : {
+			"_id" : 1
+		},
+		"name" : "_id_",
+		"ns" : "testDB.spotcollection"
+	},
+	{
+		"v" : 1,
+		"key" : {
+			"Location" : "2dsphere"
+		},
+		"name" : "Location_2dsphere",
+		"ns" : "testDB.spotcollection",
+		"2dsphereIndexVersion" : 2
+	}
+]
+`
 
 #### Sort spots on distance 
 in the mongo CLI, run:
