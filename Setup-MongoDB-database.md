@@ -6,7 +6,7 @@ on the command line run:
 #### Insert data 
 Example: 
 
-`db.spotcollection.insert({"name" : "Starbucks-Irvine-4", "aspects" : { "Wifi" : { "rating" : 2, "count" : 245 }, "Staff" : { "rating" : 3, "count" : 271 }, "Coffee" : { "rating" : 2, "count" : 218 }, "Overall" : { "rating" : 3, "count" : 260 } }, "Image" : "https://s3-us-west-2.amazonaws.com/spot-images/Spot4.png", "address" : { "Street" : "4545 Campus Drive", "City" : "Irvine", "State" : "CA", "Zip" : "92612" }, "Location" : { "type" : "Point", "coordinates" : [ -117.830849, 33.649119] }})`
+`db.spotcollection.insert({"name" : "Starbucks", "index" : "Starbucks-Irvine-2", "aspects" : { "Wifi" : { "rating" : 1, "count" : 80 }, "Staff" : { "rating" : 4, "count" : 96 }, "Coffee" : { "rating" : 3, "count" : 102 }, "Overall" : { "rating" : 2.5, "count" : 149 } }, "Image" : "https://s3-us-west-2.amazonaws.com/spot-images/Spot2.png", "address" : { "Street" : "38 Prism", "City" : "Irvine", "State" : "CA", "Zip" : 92618 }, "Location" : { "type" : "Point", "coordinates" : [ -117.750425, 33.653127 ] }})`
 
 #### Create 2dSphere index 
 in mongo CLI, run:
