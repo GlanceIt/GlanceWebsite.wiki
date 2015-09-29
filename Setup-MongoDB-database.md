@@ -6,15 +6,14 @@
 * run mongod in a separate tab to start the mongo daemon 
 * Follow [this tutorial](http://cwbuecheler.com/web/tutorials/2013/node-express-mongo) to create a DB and add data
 
-#### Connect to remote mongo DB CLI 
+#### Connect to mongo DB CLI 
 on the command line run:
-
 `mongo localhost:27017/spotDB`
 
 #### Insert data 
 Example: 
 
-`db.spotcollection.insert({"name" : "Starbucks", "index" : "Starbucks-Irvine-2", "aspects" : { "Wifi" : { "rating" : 1, "count" : 80 }, "Staff" : { "rating" : 4, "count" : 96 }, "Coffee" : { "rating" : 3, "count" : 102 }, "Overall" : { "rating" : 2.5, "count" : 149 } }, "Image" : "https://s3-us-west-2.amazonaws.com/spot-images/Spot2.png", "address" : { "Street" : "38 Prism", "City" : "Irvine", "State" : "CA", "Zip" : 92618 }, "Location" : { "type" : "Point", "coordinates" : [ -117.750425, 33.653127 ] }})`
+`db.spotcollection.insert({ "_id" : ObjectId("55f8396599de16a96789e0e2"), "name" : "Starbucks", "index" : "Starbucks-Irvine-1", "aspects" : { "Wifi" : { "rating" : 3, "count" : 150 }, "Staff" : { "rating" : 3, "count" : 155 }, "Coffee" : { "rating" : 3, "count" : 140 }, "Seating" : { "rating" : 2.5, "count" : 180 }, "Parking" : { "rating" : 3, "count" : 105 }, "Overall" : { "rating" : 3, "count" : 206 } }, "Image" : "https://s3-us-west-2.amazonaws.com/spot-images/Spot1.png", "address" : { "Street" : "6364 Irvine Blvd", "City" : "Irvine", "State" : "CA", "Zip" : 92620 }, "Location" : { "type" : "Point", "coordinates" : [ -117.740779, 33.697333 ] } })`
 
 #### Create 2dSphere index 
 in mongo CLI, run:
@@ -66,10 +65,12 @@ in mongo CLI, run:
 `db.runCommand({geoNear: "spotcollection",  near: {type: "Point", coordinates: [-117.751724, 33.650691]}, spherical: true})`
 
 ### Auto start MongoDB daemon on startup
-1. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
-2. To make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
+1. create a /data folder in your project folder. Then to make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
  1. "sudo chown -R mongodb %dbpath%"
  2. "sudo chgrp -R mongodb %dbpath%"
+
+2. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
+3. run `sudo service mongod start`
 
 ##### Use the remote mongo server (on the main server)
 * On your remote server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
