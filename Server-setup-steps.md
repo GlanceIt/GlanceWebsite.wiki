@@ -25,18 +25,11 @@
 ##### 5. Checkout the code
 `git clone https://github.com/ltmk/GlanceApp.git`
 
-##### 6. Install MongoDB
-* `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10`
-* `echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list`
-* `sudo apt-get update`
-* `sudo apt-get install -y mongodb-org`
-* Follow [this tutorial](http://cwbuecheler.com/web/tutorials/2013/node-express-mongo) to create a DB and add data
-
-##### 7. Install necessary node packages
+##### 6. Install necessary node packages
 * cd to the code directory (GlanceApp)
 * Run `npm install`
 
-##### 8. Use the remote mongo server (on the main server)
+##### 7. Use the remote mongo server (on the main server)
 * On your remote server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
 * Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
 * Try connecting to remote mongod by running `mongo <remote-server>:27017/testDB` in cmd
