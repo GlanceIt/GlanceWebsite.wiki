@@ -18,7 +18,7 @@ script
 #export HOME="/home/bitnami"
 #exec /usr/bin/sudo /opt/bitnami/nodejs/bin/node /home/etech/public_html/pricegenie.in/node/category.js > letsdance >> /var/log/pg.log 2>&1
 #exec /usr/bin/nodejs /home/ubuntu/GlanceApp/routes/index.js
-exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www
+exec /usr/local/bin/node /home/ubuntu/BasicWebapp/bin/www >> /var/log/basicApp.log 2>&1
 #exec /usr/bin/nodejs /home/ubuntu/node-js-sample/index.js
 
 end script
