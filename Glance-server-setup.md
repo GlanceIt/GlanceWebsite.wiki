@@ -23,7 +23,7 @@
 `sudo apt-get install -g express` 
 
 ##### 5. Checkout the code
-`git clone https://github.com/ltmk/GlanceApp.git`
+`git clone https://github.com/ltmk/GlanceWebsite.git`
 
 ##### 6. Install necessary node packages
 * cd to the code directory (GlanceApp)
